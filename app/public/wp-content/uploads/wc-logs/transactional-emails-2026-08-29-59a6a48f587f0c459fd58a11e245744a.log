@@ -1,0 +1,8 @@
+2026-08-29T06:01:51+00:00 INFO Email "admin_payment_gateway_enabled" sent CONTEXT: {"email_type":"admin_payment_gateway_enabled","status":"sent","recipient":"Ceylora-Admin","WC_Gateway_COD":null}
+2026-08-29T06:01:51+00:00 INFO Email "admin_payment_gateway_enabled" sent CONTEXT: {"email_type":"admin_payment_gateway_enabled","status":"sent","recipient":"Ceylora-Admin","WC_Gateway_BACS":null}
+2026-08-29T06:53:22+00:00 INFO Email "customer_completed_order" for order #74 sent CONTEXT: {"email_type":"customer_completed_order","status":"sent","recipient":"nadeesha","order":74}
+2026-08-29T06:53:22+00:00 INFO Email "new_order" for order #74 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"Ceylora-Admin","order":74}
+2026-08-29T06:53:23+00:00 INFO Email "new_order" for order #75 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"Ceylora-Admin","order":75}
+2026-08-29T06:53:23+00:00 INFO Email "customer_processing_order" for order #75 sent CONTEXT: {"email_type":"customer_processing_order","status":"sent","recipient":"rukshan","order":75}
+2026-08-29T06:53:23+00:00 INFO Email "new_order" for order #76 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"Ceylora-Admin","order":76}
+2026-08-29T06:53:23+00:00 INFO Email "customer_on_hold_order" for order #76 sent CONTEXT: {"email_type":"customer_on_hold_order","status":"sent","recipient":"nadeesha","order":76}

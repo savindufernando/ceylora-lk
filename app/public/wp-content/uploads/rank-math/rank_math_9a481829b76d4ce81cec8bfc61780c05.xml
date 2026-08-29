@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type="text/xsl" href="//ceylora-lk.local/main-sitemap.xsl"?>
+<urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd http://www.google.com/schemas/sitemap-image/1.1 http://www.google.com/schemas/sitemap-image/1.1/sitemap-image.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+	<url>
+		<loc>http://ceylora-lk.local/</loc>
+		<lastmod>2026-08-29T06:38:14+00:00</lastmod>
+	</url>
+	<url>
+		<loc>http://ceylora-lk.local/privacy-policy/</loc>
+		<lastmod>2026-08-29T06:45:49+00:00</lastmod>
+	</url>
+	<url>
+		<loc>http://ceylora-lk.local/contact/</loc>
+		<lastmod>2026-08-29T06:43:29+00:00</lastmod>
+	</url>
+	<url>
+		<loc>http://ceylora-lk.local/about-us/</loc>
+		<lastmod>2026-08-29T06:42:43+00:00</lastmod>
+	</url>
+	<url>
+		<loc>http://ceylora-lk.local/faq/</loc>
+		<lastmod>2026-08-29T06:42:43+00:00</lastmod>
+	</url>
+	<url>
+		<loc>http://ceylora-lk.local/shipping-and-returns/</loc>
+		<lastmod>2026-08-29T06:42:43+00:00</lastmod>
+	</url>
+	<url>
+		<loc>http://ceylora-lk.local/terms-and-conditions/</loc>
+		<lastmod>2026-08-29T06:42:43+00:00</lastmod>
+	</url>
+	<url>
+		<loc>http://ceylora-lk.local/shop/</loc>
+		<lastmod>2026-08-29T05:58:39+00:00</lastmod>
+	</url>
+</urlset>
