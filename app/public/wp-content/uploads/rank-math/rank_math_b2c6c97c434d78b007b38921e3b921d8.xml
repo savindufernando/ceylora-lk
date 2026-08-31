@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type="text/xsl" href="//ceylora-lk.local/main-sitemap.xsl"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+	<sitemap>
+		<loc>http://ceylora-lk.local/page-sitemap.xml</loc>
+		<lastmod>2026-08-29T08:52:24+00:00</lastmod>
+	</sitemap>
+	<sitemap>
+		<loc>http://ceylora-lk.local/product-sitemap.xml</loc>
+		<lastmod>2026-08-29T06:53:23+00:00</lastmod>
+	</sitemap>
+	<sitemap>
+		<loc>http://ceylora-lk.local/product_cat-sitemap.xml</loc>
+		<lastmod>2026-08-29T06:53:23+00:00</lastmod>
+	</sitemap>
+</sitemapindex>
